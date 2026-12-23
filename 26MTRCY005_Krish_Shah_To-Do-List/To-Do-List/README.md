@@ -17,6 +17,5 @@ HTML5, CSS3, vanilla JavaScript, browser localStorage. No backend or package ins
 Open `index.html` in a modern web browser. Tasks are stored locally in that browser profile.
 
 ## Repository
-https://github.com/playeron1/jain-dc-projects
+https://github.com/playeron1/To-Do-List
 
-The academic report and demo video are stored alongside this source folder in the parent submission folder.
