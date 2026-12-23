@@ -15,6 +15,6 @@
 - `Project_Report.pdf` — academic report (add the generated PDF here).
 
 ## Repository
-https://github.com/playeron1/jain-dc-projects
+https://github.com/playeron1/To-Do-List
 
-The source folder is committed. The PDF report and demo video are not yet present in this GitHub folder.
+The project source is available in the standalone To-Do-List repository.
