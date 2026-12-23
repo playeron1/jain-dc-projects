@@ -13,7 +13,6 @@
 ## Structure
 - `To-Do-List/` — project source code.
 - `Project_Report.pdf` — academic report (add the generated PDF here).
-- `Demo_Video.mp4` — demonstration recording (pending; add after recording).
 
 ## Repository
 https://github.com/playeron1/jain-dc-projects
